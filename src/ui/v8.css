@@ -1,0 +1,137 @@
+/* V8 - Immersive Royal HUD. Overrides older V6 and V7 presentation only. */
+:root{--royal-dark:#182c28;--royal-deep:#101f20;--royal-gold:#e7c783;--royal-sand:#f5e9c2;--royal-outline:#b78e54;--royal-mint:#c8dfce}
+html,body,#app{height:100%;height:100dvh;min-height:0;overscroll-behavior:none}
+#app{position:relative}
+#viewport canvas{touch-action:none}
+#interface{font-family:Nunito,system-ui,sans-serif}
+#interface button{transition:filter .12s ease,border-color .15s ease,background .15s ease}
+#interface button:not(:disabled):hover{filter:brightness(1.08)}
+/* Compact royal battle HUD. Keeps over 75% of the battlefield visible on a normal landscape phone. */
+.in-battle .gp-combat-head{
+ top:max(6px,env(safe-area-inset-top));left:50%;right:auto;transform:translateX(-50%);
+ width:clamp(300px,38vw,475px);max-width:calc(100vw - 14px);min-height:44px;height:46px;
+ padding:4px 8px;gap:8px;display:grid;grid-template-columns:minmax(50px,1fr) minmax(105px,1.45fr) auto;
+ background:linear-gradient(165deg,rgba(99,79,47,.97) 0%,rgba(34,58,49,.97) 30%,rgba(22,48,44,.98) 100%);
+ border:2px solid var(--royal-gold);border-radius:12px;box-shadow:0 2px 0 #5c4025,0 5px 14px #0b2016a8,inset 0 1px #fff1c779;
+ z-index:12;white-space:nowrap;
+}
+.in-battle .battle-time{display:flex;flex-direction:column;align-items:flex-start;gap:0;line-height:1.05}
+.in-battle .battle-time small{font-size:8px;letter-spacing:.11em;color:#ead6a8}
+.in-battle .battle-time b{font-size:21px;line-height:1;color:#fff7d9;font-variant-numeric:tabular-nums}
+.in-battle .battle-time b span{font-size:11px;margin-left:2px;color:#e6cd99}
+.in-battle .battle-score{gap:0;min-width:0;line-height:1.06}
+.in-battle .battle-score strong{font-size:18px;line-height:1.08;letter-spacing:3px;color:#ffe39d;text-shadow:0 1px 2px #39260d}
+.in-battle .battle-score span{font-size:9px;font-weight:900;color:#fff3c9}
+.in-battle .gp-combat-head-actions{display:flex;gap:5px;align-items:center;justify-content:end}
+.in-battle .gp-combat-head-actions button{height:32px;min-width:34px;border-radius:8px;border:1px solid #e4ce99;box-shadow:inset 0 1px #ffffff3c,0 2px #17241e88;font-size:14px;padding:4px 8px;background:linear-gradient(#496b64,#314e4c);font-weight:950;color:#fff8e5}
+.in-battle .gp-combat-head-actions button[data-gp="end"]{background:linear-gradient(#c0775c,#903f36);border-color:#f4cb9c;font-size:11px}
+.in-battle .gp-battle-controls{
+ position:absolute;left:50%;bottom:max(8px,env(safe-area-inset-bottom));transform:translateX(-50%);
+ width:min(820px,calc(100vw - 22px));max-width:none;min-width:0;
+ padding:6px 7px;background:linear-gradient(170deg,rgba(110,86,51,.96),rgba(37,69,60,.97) 24%,rgba(25,51,47,.97));
+ border:2px solid var(--royal-gold);border-radius:13px;
+ box-shadow:inset 0 1px #f7e5b46b,0 3px #64472b,0 8px 24px #0c241ebf;
+ z-index:13;
+}
+.in-battle .gp-battle-bar{display:flex;align-items:center;gap:7px;min-width:0;height:62px}
+.in-battle .gp-battle-label{flex:0 0 104px;max-width:104px;min-width:0;padding:3px 5px;border-right:1px solid #ebd9a04a;align-self:stretch;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px}
+.in-battle .gp-battle-label small{font-size:9px;color:#f6d48a;line-height:1;letter-spacing:.13em}
+.in-battle .gp-battle-label b{font-size:12px;color:#fff6dd;white-space:normal;line-height:1.12;overflow-wrap:anywhere;max-height:2.5em;overflow:hidden;text-shadow:0 1px #17291e}
+.in-battle .gp-picker{min-width:0;flex:1;display:flex;align-items:center;gap:5px;overflow-x:auto;overflow-y:hidden;padding:2px 1px 5px;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x}
+.in-battle .gp-picker::-webkit-scrollbar{display:none}
+.in-battle .gp-picker button.gp-unit{position:relative;flex:0 0 51px;min-width:51px;width:51px;height:53px;display:flex;align-items:center;justify-content:center;padding:2px;border:1.5px solid #cbb584;border-radius:9px;background:linear-gradient(155deg,#6d8c77,#3d6055);box-shadow:inset 0 1px #fff4c45e,0 2px #162c21;overflow:hidden;transform:none}
+.in-battle .gp-picker button.gp-unit.gp-active{border:2px solid #ffedaa;background:linear-gradient(#bb955b,#82633c);box-shadow:inset 0 0 0 1px #fff4c78c,0 0 0 1.5px #bc8844,0 0 11px #ffcd648f}
+.in-battle .gp-picker button.gp-unit:disabled{opacity:.32;filter:grayscale(.8)}
+.in-battle .gp-unit-art{display:block;width:100%;height:100%;max-height:45px;max-width:45px;min-width:0;min-height:0;overflow:hidden;border-radius:6px}
+.in-battle .gp-unit-art img.gp-icon-3d{display:block;width:100%;height:100%;object-fit:cover;max-width:100%;max-height:100%;border-radius:6px;background:transparent}
+.in-battle .gp-unit-count{position:absolute;right:1px;bottom:0;min-width:15px;min-height:15px;padding:0 3px;border-radius:6px 0 6px 0;background:linear-gradient(#304d42,#18322e);color:#fff7cf;font-size:10px;line-height:15px;letter-spacing:0;font-weight:950;box-shadow:0 0 0 1px #e1c58d7a}
+.in-battle .gp-skill-toggle{flex:0 0 57px;width:57px;height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:1px 2px;border-radius:9px;background:linear-gradient(155deg,#4d7991,#30556b);border:1.5px solid #b5d6d3;color:#ffe7aa;box-shadow:inset 0 1px #ffffff68,0 2px #1a3037;font-size:23px;font-weight:900}
+.in-battle .gp-skill-toggle span{font-size:9px;line-height:1.1;color:#fff8de;letter-spacing:.03em}
+.in-battle .gp-skill-toggle.active{background:linear-gradient(#b49658,#736039);border-color:#ffe7aa}
+.in-battle .gp-abilities{display:flex;align-items:center;justify-content:flex-start;gap:6px;padding:7px 1px 2px;margin-top:4px;border-top:1px solid #f1d49b70;max-height:65px;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;touch-action:pan-x}
+.in-battle .gp-abilities button.gp-skill{min-width:0;flex:0 0 auto;height:42px;display:flex;align-items:center;gap:5px;padding:3px 7px;background:linear-gradient(#4f827d,#2c5d58);border:1px solid #a8dfbe;border-radius:8px;color:#fff9df;font-size:11px;line-height:1.1;white-space:nowrap;box-shadow:0 2px #243b32}
+.in-battle .gp-abilities button.gp-skill:disabled{opacity:.42;filter:grayscale(.6)}
+.in-battle .gp-skill-art{display:inline-flex;width:29px;height:29px;flex:0 0 29px;overflow:hidden;border-radius:5px}
+.in-battle .gp-skill-art img.gp-icon-3d{width:29px;height:29px;object-fit:cover}
+.in-battle .gp-skill-name{max-width:125px;overflow:hidden;text-overflow:ellipsis;font-size:10px;font-weight:900}
+.in-battle .gp-skill-cd,.in-battle .gp-skill-ready{font-size:9px;padding:2px 4px;border-radius:4px;background:#142e2d;color:#d7dbd4}
+.in-battle .gp-skill-ready{color:#f5e49e}
+.in-battle .gp-abilities button.gp-dev-action{background:linear-gradient(#6a7186,#3e506a);border-color:#a6b7ca;padding:4px 10px}
+.in-battle .gp-skill-empty{font-size:11px;color:#e7dbc0;padding:6px}
+/* Main village and management menus. Less visual noise with more distinct hierarchy. */
+.top-overlay,.resource-row,.mission-card,.right-summary,.quick-actions,.bottom-nav{filter:drop-shadow(0 2px 5px #10221a5c)}
+.top-overlay{z-index:4}
+.quick-actions{z-index:5}
+.quick-actions button.fullscreen-toggle{color:#fff1bb;background:linear-gradient(#5c796d,#35564c);border-color:#e7c889}
+.resource-pill{border-color:#f1dcacaa;box-shadow:inset 0 1px #ffffff52,0 3px #122d2569}
+.sheet,.gp-sheet{border-color:#d8b778;border-bottom-color:#8c633c;background:linear-gradient(158deg,#69533bbf 0,#274a42f5 11%,#1c3935fa 100%);box-shadow:inset 0 2px #ffe7b880,0 5px 0 #49331c,0 14px 40px #061a16a0}
+.sheet-header,.gp-header{background:linear-gradient(#816442,#37524a 60%,#2b443d);border-bottom-color:#ddbe838c}
+.sheet-header h2,.gp-header h2{letter-spacing:.025em;text-shadow:0 2px #24352e}
+.gp-entry,.build-item,.gp-hero,.gp-choice button{box-shadow:inset 0 1px #fff4d733,0 3px #1d3528a8}
+.gp-entry button,.gp-hero button,.gp-choice button,.dev-tabs button{border-radius:9px}
+.bottom-nav button{border-radius:11px;box-shadow:inset 0 1px #fff0c76e,0 3px #4630217c}
+/* Large battle result remains centered but does not swallow the scene. */
+.in-battle .gp-results{width:min(400px,calc(100vw - 20px));padding:14px;border-width:3px;border-radius:15px;max-height:calc(100dvh - 16px)}
+.in-battle .result-stars{line-height:1.05}
+/* Entrance overlay: the user gesture makes fullscreen possible in Chrome Android. */
+#immersive-welcome{position:fixed;inset:0;z-index:4000;display:none;place-items:center;padding:max(10px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom));background:radial-gradient(ellipse at 50% 44%,#1f5145e9,#0b201eea 68%),linear-gradient(#0e231ddd,#0e231ddd);color:#fff2d1;pointer-events:auto}
+#immersive-welcome.visible{display:grid}
+.immersive-card{width:min(410px,93vw);max-height:95dvh;overflow-y:auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:9px;padding:clamp(16px,3vh,27px);border:2px solid #e6c181;border-radius:21px;background:linear-gradient(165deg,#755938ee 0,#2b4942fa 24%,#162e2cfc);box-shadow:inset 0 2px #fae4ac80,0 6px #52391e,0 15px 55px #051e1ad9}
+.immersive-emblem{font-size:52px;line-height:1;color:#ffdb80;text-shadow:0 2px 12px #e1a54855}
+.immersive-card>small{font-size:10px;letter-spacing:.17em;color:#ddcc9c}
+.immersive-card h1{font-size:clamp(22px,3vw,33px);margin:0;line-height:1.15;letter-spacing:.075em;color:#ffe8ac;text-shadow:0 3px #583d22}
+.immersive-card h1 span{color:#fbf7eb}
+.immersive-card p{font-size:12px;line-height:1.4;margin:2px 0 7px;max-width:300px;color:#e0e7d4}
+.immersive-card button{font-size:13px;font-weight:1000;letter-spacing:.06em;border-radius:11px;min-height:42px;padding:9px 16px}
+.immersive-start{width:100%;background:linear-gradient(#b8d875,#4a9e46);color:white;border:2px solid #edf5bb;box-shadow:0 3px #336930;text-shadow:0 1px #34613a}
+.immersive-windowed{width:100%;background:linear-gradient(#49665f,#2d4541);color:#e0dec8;border:1px solid #9cb4a1}
+.immersive-hint{font-size:10px;color:#dfc89a}
+#immersive-feedback{position:fixed;z-index:4100;top:16px;left:50%;transform:translateX(-50%);max-width:min(510px,96vw);width:max-content;border:2px solid #e8c68b;border-radius:11px;background:#214139ed;color:#fff6da;padding:10px 15px;font-size:12px;box-shadow:0 6px 25px #0c1e1b8c;display:none;text-align:center}
+#immersive-feedback.show{display:block}
+/* Narrow phones and ultrashort landscape viewports */
+@media(max-width:620px){
+ .in-battle .gp-combat-head{width:min(330px,calc(100vw - 12px));height:42px;min-height:42px;padding:3px 7px;gap:5px;border-width:1.5px}
+ .in-battle .battle-time b{font-size:17px}
+ .in-battle .battle-time small{font-size:7px}
+ .in-battle .battle-score strong{font-size:15px;letter-spacing:2px}
+ .in-battle .battle-score span{font-size:7px}
+ .in-battle .gp-combat-head-actions button{height:30px;min-width:29px;padding:2px 5px}
+ .in-battle .gp-combat-head-actions button[data-gp="end"] span{display:none}
+ .in-battle .gp-battle-controls{width:calc(100vw - 10px);bottom:max(5px,env(safe-area-inset-bottom));padding:4px 5px;border-width:1.5px}
+ .in-battle .gp-battle-bar{height:49px;gap:4px}
+ .in-battle .gp-battle-label{flex-basis:67px;max-width:67px;padding-left:1px}
+ .in-battle .gp-battle-label small{font-size:7px}
+ .in-battle .gp-battle-label b{font-size:9px}
+ .in-battle .gp-picker{gap:4px}
+ .in-battle .gp-picker button.gp-unit{flex-basis:42px;min-width:42px;width:42px;height:43px;border-radius:8px}
+ .in-battle .gp-unit-art{width:38px;height:38px;max-width:38px;max-height:38px}
+ .in-battle .gp-unit-count{font-size:9px;min-height:12px;line-height:12px}
+ .in-battle .gp-skill-toggle{flex-basis:44px;width:44px;height:43px;font-size:19px}
+ .in-battle .gp-skill-toggle span{font-size:8px}
+ .in-battle .gp-abilities{max-height:55px;gap:4px;padding-top:4px}
+ .in-battle .gp-abilities button.gp-skill{height:37px;font-size:9px}
+ .in-battle .gp-skill-name{max-width:74px}
+ .in-battle .gp-skill-art,.in-battle .gp-skill-art img.gp-icon-3d{width:24px;height:24px;flex-basis:24px}
+ .in-battle .gp-results{padding:10px}
+ .quick-actions button.fullscreen-toggle{height:35px;width:35px;font-size:18px}
+}
+@media(max-height:490px) and (min-width:621px){
+ .in-battle .gp-combat-head{top:3px;height:39px;min-height:39px}
+ .in-battle .battle-time b{font-size:17px}
+ .in-battle .gp-battle-controls{bottom:4px;padding:3px 6px}
+ .in-battle .gp-battle-bar{height:50px}
+ .in-battle .gp-picker button.gp-unit{height:43px;flex-basis:43px;min-width:43px;width:43px}
+ .in-battle .gp-unit-art{max-width:37px;max-height:37px}
+ .in-battle .gp-skill-toggle{height:43px;flex-basis:51px}
+ .in-battle .gp-battle-label b{font-size:10px}
+ .sheet,.gp-sheet{max-height:calc(100dvh - 80px)}
+ .in-battle .gp-results{max-height:calc(100dvh - 10px);overflow:auto}
+}
+@media(max-width:380px){
+ .in-battle .gp-combat-head{width:calc(100vw - 9px)}
+ .in-battle .gp-battle-label{flex-basis:58px;max-width:58px}
+ .in-battle .gp-skill-toggle{flex-basis:41px;width:41px}
+ .in-battle .gp-picker button.gp-unit{flex-basis:40px;min-width:40px;width:40px}
+}
+/* Final spacing pass: trim chrome without shrinking tap targets. */
+@media(min-width:621px){.in-battle .gp-battle-controls{padding:3px 7px}.in-battle .gp-abilities{padding-top:4px;padding-bottom:1px;margin-top:2px}}

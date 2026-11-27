@@ -1,0 +1,38 @@
+{
+  "healing": {
+    "file": "./models/spells/healing.glb",
+    "triangles": 3656,
+    "bytes": 41968,
+    "sha256": "86b6c73ca8d725fbd165d70fa3666fdc7ab8d917f19ab4e0c5134db0f8d0bb13"
+  },
+  "fury": {
+    "file": "./models/spells/fury.glb",
+    "triangles": 1120,
+    "bytes": 25132,
+    "sha256": "df11a58679690578a5ac8f83a2ea8de1b54ae050ff809a104106f6e79b6384cc"
+  },
+  "thunder": {
+    "file": "./models/spells/thunder.glb",
+    "triangles": 1120,
+    "bytes": 23488,
+    "sha256": "a1cade7503de25415821abe9271ef34292c562eca762fde6dc8c198904778468"
+  },
+  "frost": {
+    "file": "./models/spells/frost.glb",
+    "triangles": 768,
+    "bytes": 17332,
+    "sha256": "98a5fe7cee98c1cffa87f0519311d24a0845ec08da9ebab3d6ed0a813306dce0"
+  },
+  "veil": {
+    "file": "./models/spells/veil.glb",
+    "triangles": 1216,
+    "bytes": 25732,
+    "sha256": "339de5486dd07e2e6c1629662a911663aca573fbddee4329f0da85ad0e427657"
+  },
+  "meteor": {
+    "file": "./models/spells/meteor.glb",
+    "triangles": 432,
+    "bytes": 10504,
+    "sha256": "c7dc8bc3c811fb4d961e026eb0ca62e8726dc8d8b9090589994e6deedf0bf139"
+  }
+}

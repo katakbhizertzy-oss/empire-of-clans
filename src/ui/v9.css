@@ -1,0 +1,113 @@
+/* Empire of Clans V9 — Royal Wars. Original visual vocabulary, compact touch UI. */
+:root{--cw-ink:#102b30;--cw-line:#bba47b;--cw-paper:#f5e7bf;--cw-accent:#e8bb68;--cw-mint:#9ddcba;--cw-shadow:0 4px 18px #09191387}
+.gp-sheet:has(.clan-hub-top),.gp-sheet:has(.clan-join-hero){background:linear-gradient(155deg,#213f3e 0%,#254a43 42%,#152b32 100%)}
+.gp-sheet:has(.clan-hub-top) .gp-scroll,.gp-sheet:has(.clan-join-hero) .gp-scroll{padding:10px 13px 20px}
+.bottom-nav button.nav-clans{border-color:#ddc48f;background:linear-gradient(170deg,#647f77,#325d57);color:#fff5d6}
+.bottom-nav button.nav-clans span{filter:drop-shadow(0 0 4px #ffc76a77)}
+.clan-crest{display:grid;place-items:center;flex:0 0 53px;width:53px;height:59px;border:2px solid #f5d28f;border-radius:12px 12px 19px 19px;clip-path:polygon(5% 0,95% 0,95% 72%,50% 100%,5% 72%);box-shadow:inset 0 2px 0 #fff6d999,0 4px #102d30;color:#ffdf95;filter:drop-shadow(0 4px 4px #061a2080)}
+.clan-crest i{font:normal 29px system-ui;text-shadow:1px 2px 4px #142732}
+.clan-crest.banner-0{background:linear-gradient(135deg,#154c64,#52a4b0 52%,#24415b)}
+.clan-crest.banner-1{background:linear-gradient(135deg,#7f422e,#c96a42 52%,#733624)}
+.clan-crest.banner-2{background:linear-gradient(135deg,#3e3668,#9170d5 52%,#524370)}
+.clan-crest.banner-3{background:linear-gradient(135deg,#3c593c,#72b57c 52%,#254f41)}
+.clan-crest.banner-4{background:linear-gradient(135deg,#8a692b,#dbbc68 52%,#70512b)}
+.clan-crest.banner-5{background:linear-gradient(135deg,#5f263c,#bf5a75 52%,#692b50)}
+.clan-crest.banner-6{background:linear-gradient(135deg,#1a5370,#6caed6 52%,#1a4667)}
+.clan-crest.banner-7{background:linear-gradient(135deg,#4e5559,#a4b0ad 52%,#3d5056)}
+.ai-tag{display:inline-block;padding:2px 6px;border:1px solid #94c5be80;border-radius:4px;color:#b2f3db;background:#163a3880;font-size:9px;letter-spacing:.07em;font-weight:800}
+.clan-join-hero,.clan-hub-top{display:flex;align-items:center;gap:14px;padding:13px 14px;margin-bottom:9px;border:1px solid #d7bd87;border-radius:13px;background:radial-gradient(ellipse at 70% 10%,#5d7a6a55,transparent 65%),linear-gradient(140deg,#40534d,#273d3c 70%);box-shadow:inset 0 1px #ffe1a46b,0 5px #112622b3;color:#fbebc7}
+.clan-join-hero h3,.clan-hub-top h3{margin:3px 0;color:#ffe1a1;font-size:clamp(18px,2.2vw,25px);text-shadow:0 2px #15302c}
+.clan-join-hero small,.clan-hub-top small{font-size:9px;letter-spacing:.10em;color:#d9ceab}
+.clan-join-hero p,.clan-hub-top p{margin:4px 0 0;color:#cbdcd3;font-size:11px;line-height:1.35}
+.clan-glory-icon{display:grid;place-items:center;flex:0 0 76px;height:78px;border:2px solid #eed49b;border-radius:18px;background:linear-gradient(145deg,#8c7447,#33564d);font-size:54px;color:#ffe4a5}
+.clan-hub-badges{display:flex;flex-direction:column;gap:5px;margin-left:auto;align-self:center;color:#e7f4d9;font-size:11px;font-weight:850;white-space:nowrap}
+.clan-hub-badges span{background:#1c3732;border-radius:7px;border:1px solid #76958a;padding:5px 7px;text-align:center}
+.clan-tabs{display:flex;gap:5px;margin:7px 0 10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.clan-tabs button{flex:0 0 auto;padding:9px 10px;min-height:38px;border-radius:8px;background:linear-gradient(#456b61,#2a4e47);border:1px solid #7faaa2;color:#edf4db;font-size:10px;font-weight:900;white-space:nowrap}
+.clan-tabs button.active{background:linear-gradient(#cbab68,#8b633d);border-color:#f6e6b9;box-shadow:inset 0 1px #fff5cd80;color:#fff8e7}
+.clan-create,.clan-search{display:flex;align-items:center;gap:7px;margin:7px 0 11px}
+.clan-create input,.clan-search input,.clan-chat-input input,.clan-war-setup select,.clan-search select{min-width:0;min-height:39px;flex:1;border:1px solid #bdac87;border-radius:8px;background:#153331;color:#fff7db;padding:8px 11px;font-size:12px;outline-color:#e2c781}
+.clan-search select{flex:0 1 135px;font-size:10px;padding:8px 5px}
+.clan-create button,.clan-search button,.clan-war-setup button,.clan-chat-input button{border:2px solid #e6d5a5;border-radius:8px;min-height:39px;padding:7px 13px;color:#fff9de;font-weight:950;font-size:11px;background:linear-gradient(#6ea663,#3c784f);text-shadow:0 1px #225331}
+.clan-search button{background:linear-gradient(#7c927c,#466b62);border-color:#bcccb1}
+.clan-gold-action{background:linear-gradient(#ecb65e,#bb773a)!important;border-color:#f7db9e!important;box-shadow:0 3px #734628!important;color:#fffdf0!important;min-height:38px;font-weight:950!important;text-shadow:0 2px #a05b2e!important}
+.clan-browser{padding:8px;border-radius:12px;border:1px solid #90a7974f;background:#12302b4c}
+.clan-heading-row,.clan-war-sections{display:flex;align-items:center;justify-content:space-between;gap:7px;margin:7px 0 8px;color:#f1d99b}
+.clan-heading-row h3,.clan-war-sections h3{font-size:13px;margin:0;letter-spacing:.055em}
+.clan-heading-row span,.clan-war-sections small{color:#bfcec3;font-size:10px}
+.clan-catalog,.clan-roster,.clan-war-targets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.clan-item{display:flex;align-items:center;gap:9px;min-width:0;min-height:76px;padding:7px 9px;border:1px solid #a0ae90a0;border-radius:10px;background:linear-gradient(145deg,#496b60dd,#284942e8);box-shadow:inset 0 1px #ffffff2f,0 3px #132924a8}
+.clan-item .clan-crest{width:36px;height:44px;flex:0 0 36px;border-width:1px}
+.clan-item .clan-crest i{font-size:18px}
+.clan-item-info{display:flex;flex:1;min-width:0;flex-direction:column;gap:3px;color:#fff2cf}
+.clan-item-info b{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clan-item-info b small{font-size:8px;color:#9fc9b5}
+.clan-item-info span{font-size:10px;color:#d9e7d2}
+.clan-item-info>small{color:#c2c3a6;font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clan-item-side{display:flex;flex-direction:column;align-items:end;gap:3px;flex:0 0 70px;color:#f8dea4}
+.clan-item-side b{font-size:11px}.clan-item-side small{font-size:9px}
+.clan-item-side button,.clan-war-target button{width:100%;min-height:27px;border:1px solid #e1d6a0;border-radius:6px;background:linear-gradient(#90b763,#478449);color:#fff;font-size:9px;font-weight:900}
+.clan-item-side button:disabled,.clan-war-target button:disabled{opacity:.4;filter:grayscale(.9)}
+.clan-pages{display:flex;align-items:center;justify-content:center;gap:12px;margin:10px 0 1px;color:#e5d5ac;font-size:10px}
+.clan-pages button,.clan-muted-action{border:1px solid #bbba9d;border-radius:7px;background:linear-gradient(#547368,#34544d);color:#fff2db;padding:8px 14px;font-size:10px;font-weight:900}
+.clan-pages button:disabled{opacity:.33}
+.clan-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:6px 0 11px}
+.clan-stat{padding:11px;background:linear-gradient(150deg,#3f685c,#24483e);border:1px solid #b2a679a0;border-radius:9px;text-align:center;box-shadow:inset 0 1px #fff9c72b}
+.clan-stat small{color:#cadac3;font-size:10px}
+.clan-stat b{display:block;margin:3px 0;color:#ffe4a6;font-size:25px}.clan-stat b span{font-size:12px}
+.clan-stat p{margin:0;font-size:9px;color:#b2c9b7}
+.clan-feature{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px;margin:8px 0;border:1px solid #dcc18e;border-radius:10px;background:radial-gradient(ellipse at 95% 5%,#a1774052,transparent 50%),linear-gradient(110deg,#5a5644,#244a43)}
+.clan-feature small{color:#f4d598;font-size:10px}.clan-feature h3{margin:6px 0;font-size:18px;color:#fff5d3}.clan-feature p{font-size:11px;line-height:1.4;color:#daeadc;max-width:480px}
+.clan-feature button{flex:0 0 auto;padding:8px 12px;border-radius:8px}
+.clan-twin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+.clan-twin button{display:flex;flex-direction:column;gap:4px;text-align:left;padding:11px;border-radius:9px;border:1px solid #7faca3;color:#f9ebc5;background:linear-gradient(#3c6762,#234642)}
+.clan-twin strong{font-size:12px}.clan-twin span{font-size:10px;color:#bbd8c9}
+.clan-member{display:flex;align-items:center;gap:8px;padding:8px;border:1px solid #86ae9e88;border-radius:9px;background:linear-gradient(#466d62,#264942);min-width:0}
+.ai-avatar{display:grid;place-items:center;width:38px;height:39px;flex:0 0 38px;border:1px solid #ddc78a;border-radius:9px;background:linear-gradient(130deg,#aa8251,#375f53);font-size:22px;color:#f8dc90}
+.ai-avatar.avatar-1,.ai-avatar.avatar-5{background:linear-gradient(#6889b6,#375b63)}
+.ai-avatar.avatar-2,.ai-avatar.avatar-7{background:linear-gradient(#996f9a,#434d6c)}
+.clan-member>div:nth-child(2){display:flex;flex:1;min-width:0;flex-direction:column;gap:3px}
+.clan-member strong{font-size:11px;color:#fff3d3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clan-member small{font-size:9px;color:#bed5c8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.member-power{display:flex;flex-direction:column;gap:2px;flex:0 0 43px;color:#f1d59d;font-size:10px;font-weight:800}
+.clan-chat-notice{color:#bad6c5;font-size:10px;padding:8px;border:1px solid #83a18d6c;border-radius:8px;margin-bottom:9px}
+.clan-messages{display:flex;flex-direction:column;gap:8px;min-height:160px;max-height:35dvh;overflow-y:auto;padding:9px;background:#122e2d7d;border:1px solid #779e9288;border-radius:9px}
+.clan-message{max-width:90%;align-self:flex-start;padding:7px 10px;border:1px solid #84b7a1a8;border-radius:9px 9px 9px 3px;background:#2b5954;color:#f0f4df}
+.clan-message.mine{align-self:flex-end;background:#715d36;border-color:#e6d099;border-radius:9px 9px 3px 9px}
+.clan-message.war-message{border-color:#dbbd7e;background:#5f4935}
+.clan-message b{font-size:10px;color:#f4d996}.clan-message p{margin:2px 0 0;font-size:11px;line-height:1.4;overflow-wrap:anywhere}
+.clan-chat-input{display:flex;gap:7px;margin:8px 0}
+.clan-war-launch{margin-bottom:10px}.clan-war-setup{display:grid;grid-template-columns:1fr 1.5fr auto;align-items:end;gap:8px;margin-bottom:10px}
+.clan-war-setup label{font-size:10px;color:#e1d29e;font-weight:800;display:flex;flex-direction:column;gap:4px}
+.clan-war-setup select{width:100%;min-height:39px}
+.clan-war-setup button{padding:8px}
+.clan-war-banner{padding:10px 13px;border-radius:13px;border:2px solid #d7bf86;background:radial-gradient(ellipse at 50% 0,#8d6d4355,transparent 72%),linear-gradient(#42594b,#203f3d);color:#efdfb7;text-align:center}
+.clan-war-badge{display:inline-block;font-size:10px;padding:5px 9px;margin-right:8px;border-radius:14px;background:#9f6438;color:#fff2c8;border:1px solid #f0c28d;font-weight:900;letter-spacing:.06em}
+.clan-war-badge.finished{background:#526f61}
+.clan-war-banner>span:not(.clan-war-badge){font-size:10px;font-weight:800;color:#e9f4d5}
+.clan-war-score{display:grid;grid-template-columns:minmax(0,1fr) 35px minmax(0,1fr);align-items:center;gap:8px;margin:7px 0}
+.clan-war-score>div{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px}
+.clan-war-score .clan-crest{width:38px;height:44px;flex-basis:44px}.clan-war-score .clan-crest i{font-size:18px}
+.clan-war-score b{font-size:12px;color:#f5efdf;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.clan-war-score strong{font-size:32px;color:#ffd782;line-height:1}
+.clan-war-score strong small{font-size:16px}.clan-war-score small{font-size:9px;color:#bcd7cb}
+.clan-vs{font-weight:950;color:#efd296;font-size:16px}
+.clan-war-banner p{margin:3px;font-size:10px;color:#d5d4b0}
+.clan-war-target{min-width:0;display:flex;align-items:center;gap:6px;padding:8px;border-radius:9px;border:1px solid #a2ab8f9e;background:linear-gradient(135deg,#47695e,#26433e)}
+.clan-war-target .target-rank{color:#f9df99;font-size:15px;font-weight:950;flex:0 0 18px}
+.clan-war-target .target-logo{font-size:27px;color:#dfbc79;text-shadow:0 2px #264037}
+.clan-war-target>div:nth-child(3){display:flex;min-width:0;flex:1;flex-direction:column;gap:3px}
+.clan-war-target b{font-size:10px;color:#fff1ce;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.clan-war-target small{font-size:9px;color:#b7d5c4}
+.clan-war-target button{flex:0 0 62px;width:62px;min-height:37px;background:linear-gradient(#d79b57,#ac5e37);border-color:#e7c28d}
+.clan-battle-feed{display:grid;gap:5px;background:#102f2b69;padding:8px;border-radius:9px;border:1px solid #7c9a8e55;max-height:190px;overflow:auto}
+.clan-battle-feed>div{display:flex;align-items:center;gap:7px;color:#d8e1cf;font-size:10px}
+.clan-battle-feed b{color:#e8d3a4}.clan-battle-feed strong{margin-left:auto;color:#ffda88}.clan-battle-feed small{color:#b9cfc0}
+.clan-war-history{display:grid;gap:5px}
+.clan-war-history>div{display:flex;justify-content:space-between;padding:9px;border-radius:7px;background:#284b46;border:1px solid #77998766;color:#e5debf;font-size:10px}
+.clan-war-history b{color:#f1c887}.clan-war-finished{padding:14px;text-align:center;border:1px solid #cab78b;border-radius:10px;background:#25473e;margin:8px 0}.clan-war-finished .war-score{display:flex;justify-content:center;align-items:center;gap:22px;color:#f7da97}.clan-war-finished .war-score b{font-size:30px}.clan-war-finished .war-score small{font-size:10px;display:block}.clan-war-finished p{color:#d7e1cb;font-size:11px}
+@media(max-width:690px){.clan-catalog,.clan-roster{grid-template-columns:1fr}.clan-war-targets{grid-template-columns:1fr}.clan-feature{flex-direction:column;align-items:stretch}.clan-feature button{width:100%}.clan-hub-badges{display:none}.clan-war-setup{grid-template-columns:1fr 1fr}.clan-war-setup button{grid-column:1/-1}.clan-search{flex-wrap:wrap}.clan-search input{flex-basis:55%}.clan-search select{flex-basis:100%}}
+@media(min-width:691px) and (max-height:530px){.clan-hub-top{padding:5px 10px;margin-bottom:4px}.clan-hub-top .clan-crest{width:40px;height:43px;flex-basis:40px}.clan-tabs{margin:4px 0}.clan-tabs button{min-height:30px;padding:5px 8px}.clan-war-banner{padding:5px 8px}.clan-war-score{margin:3px 0}.clan-war-score strong{font-size:22px}.clan-war-score .clan-crest{width:27px;height:29px;flex-basis:29px}.clan-war-score .clan-crest i{font-size:13px}.clan-join-hero{padding:5px 10px}.clan-join-hero .clan-glory-icon{height:49px;font-size:34px;flex-basis:50px}.clan-war-targets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.clan-tabs button{padding:8px 7px;font-size:9px}.clan-stat{padding:6px}.clan-stat b{font-size:19px}.clan-stat small{font-size:8px}.clan-join-hero{padding:9px}.clan-glory-icon{flex-basis:54px;height:57px;font-size:35px}.clan-create{flex-wrap:wrap}.clan-create input,.clan-create button{flex-basis:100%}.bottom-nav{gap:1px}.bottom-nav button{font-size:6px;padding:2px 0}.bottom-nav button span{font-size:18px}.bottom-nav button.nav-attack{min-width:50px}}
+
+.war-result-badge{text-align:center;color:#f3dfae;font-size:10px;font-weight:950;letter-spacing:.10em;padding:5px;background:#254b4266;border-radius:6px;margin-bottom:5px}

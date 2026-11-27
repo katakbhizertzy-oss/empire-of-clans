@@ -1,0 +1,87 @@
+/* EMPIRE OF CLANS V10 — original Festival of Legends royal event interface */
+:root{--v10-ivory:#fff2d0;--v10-gold:#e9c786;--v10-border:#cba66d}
+.bottom-nav .nav-events{background:linear-gradient(152deg,#8b525d,#472d55)!important;border:1.5px solid #f0c2b2!important;color:#ffebcd!important;text-shadow:0 1px 3px #442836;box-shadow:inset 0 1px #ffe0c545}
+.bottom-nav .nav-events span{filter:drop-shadow(0 2px 3px #372936a2)}
+.gp-sheet:has(.ev-root){width:min(760px,calc(100vw - 20px));height:min(78dvh,770px);background:linear-gradient(155deg,#263e39fa,#182c32fa 70%,#26323df8);border:2px solid #d4b079;box-shadow:0 12px 50px #051c23db,inset 0 1px #fff0ce42}
+.gp-sheet:has(.ev-root) .gp-header{padding:10px 15px;background:linear-gradient(100deg,#534536ed,#283c3aec)}
+.gp-sheet:has(.ev-root) .gp-header h2{font-size:17px}
+.gp-sheet:has(.ev-root) .gp-scroll{padding:9px 12px 13px;scrollbar-color:#c4a578 #243934}
+.ev-root{font-family:system-ui,-apple-system,sans-serif;color:#fff0cf}
+.ev-root button,.ev-root input,.ev-root select{touch-action:manipulation}
+.ev-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:10px;min-height:142px;padding:17px 20px 13px;border:1.5px solid #f1c982;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 89% 20%,#d7a56c64 0,transparent 48%),linear-gradient(118deg,#6f4561,#284957 68%,#263e4a);box-shadow:inset 0 1px #fff6da77,0 4px #152f2c}
+.ev-hero:before{content:'';position:absolute;inset:0;opacity:.23;background:repeating-linear-gradient(38deg,transparent 0 36px,#eac79d 37px,transparent 38px 80px);pointer-events:none}
+.ev-hero-content{position:relative;z-index:2;min-width:0}
+.ev-overline{display:block;font-size:9px;font-weight:1000;letter-spacing:.17em;color:#ffe5a7}
+.ev-hero h3{font-family:Georgia,serif;letter-spacing:.02em;font-size:28px;line-height:1.05;margin:5px 0;text-shadow:0 3px #3a2d31}
+.ev-hero h3 em{font-style:normal;color:#ffe2a5}
+.ev-hero p{font-size:10px;line-height:1.35;color:#f7e6cf;margin:4px 0 10px;max-width:450px}
+.ev-hero-stats{display:flex;gap:6px;flex-wrap:wrap}
+.ev-hero-stats span{font-size:8px;letter-spacing:.03em;background:#16383c9f;border:1px solid #f7e3b454;padding:5px 8px;border-radius:7px;white-space:nowrap}
+.ev-hero-stats b{font-size:13px;color:#ffe19d}
+.ev-hero-art{position:relative;min-height:130px;display:grid;place-items:center}
+.ev-shield{display:grid;place-items:center;border-radius:44% 44% 48% 48%;width:85px;height:100px;background:radial-gradient(ellipse at 35% 21%,#fff6db,#edbd69 36%,#9f6c43 72%,#584248);border:6px double #ffdea1;box-shadow:0 2px 19px #fdce6a8e,inset 0 0 0 3px #50333f;color:#fff0ba;font-size:47px;text-shadow:0 2px 2px #815844;transform:rotate(-8deg)}
+.ev-orbit{position:absolute;font-size:28px;filter:drop-shadow(0 4px 4px #142c3c)}
+.ev-orbit-a{top:6px;left:14px;transform:rotate(-20deg)}.ev-orbit-b{top:6px;right:8px;transform:rotate(15deg)}.ev-orbit-c{bottom:8px;right:31px;transform:rotate(8deg)}
+.ev-tickets{display:flex;gap:10px;align-items:center;justify-content:space-between;margin:8px 0;padding:8px 12px;border:1px solid #d0ab73a8;border-radius:10px;background:linear-gradient(90deg,#3d503e,#29473e)}
+.ev-tickets span{font-size:11px;font-weight:950}.ev-tickets b{color:#ffe2a0;font-size:16px}.ev-tickets small{font-size:9px;color:#c5d4c2}
+.ev-tabs{display:flex;overflow-x:auto;gap:5px;margin-bottom:8px;padding:1px 0 3px;scrollbar-width:none}.ev-tabs button{white-space:nowrap;padding:8px 11px;border:1px solid #85a3967a;border-radius:8px;background:#29483f;color:#e0e6d5;font-size:9px;font-weight:950;letter-spacing:.04em}
+.ev-tabs button.active{background:linear-gradient(#efce8e,#bb8452);border-color:#ffebbd;color:#402e28}
+.ev-featured{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:6px 0 9px}.ev-featured strong{font-size:10px;color:#eacc8f;letter-spacing:.09em;white-space:nowrap}.ev-featured>div{display:flex;gap:5px;overflow-x:auto}
+.ev-featured button{white-space:nowrap;background:linear-gradient(130deg,#496557,#283e40);border:1px solid var(--festival-color,#deae73);color:#f1e9d6;padding:6px 9px;border-radius:8px;font-size:9px;font-weight:850}
+.ev-filter{display:flex;gap:6px;align-items:center;margin-bottom:6px}.ev-filter button,.ev-filter select,.ev-filter input{height:34px;padding:7px 9px;border-radius:8px;border:1px solid #799b8a;background:#1c3a3d;color:#faecd1;font-size:10px;min-width:0}
+.ev-filter input{flex:1}.ev-filter select{flex:0 1 170px}.ev-filter .ev-all-worlds{background:#6d5940;font-weight:950;border-color:#ecbf7d}.ev-filter button:last-child{background:#40645a;font-weight:950}
+.ev-count{font-size:9px;font-weight:850;letter-spacing:.11em;color:#bfcfb7;padding:3px 0 7px}
+.ev-quests{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ev-quest{background:linear-gradient(137deg,#33584e,#1b3b3c);border:1px solid #90ad949e;border-top:2px solid var(--quest-tint);border-radius:11px;padding:9px;min-width:0;box-shadow:inset 0 1px #ffffff1c,0 2px #122824}
+.ev-quest.raid{background:linear-gradient(125deg,#604d49,#26413f);border-color:#e4be81}
+.ev-quest-top{display:flex;gap:7px;align-items:center;min-width:0}.ev-quest-icon{width:37px;height:37px;flex:0 0 37px;display:grid;place-items:center;font-size:23px;border-radius:9px;background:#183c408e;border:1px solid #e8d4a368}
+.ev-quest-copy{min-width:0;flex:1}.ev-quest-copy small{display:block;font-size:7px;color:#edce99;letter-spacing:.08em;font-weight:900}.ev-quest-copy strong{display:block;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff3d3}.ev-quest-copy span{display:block;color:#d0e1cf;font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev-quest-progress{text-align:right;white-space:nowrap}.ev-quest-progress b{display:block;color:#ffe2a3;font-size:16px;font-variant-numeric:tabular-nums}.ev-quest-progress small{display:block;font-size:9px;color:#bcd6c6}
+.ev-progress-track{height:5px;border-radius:3px;background:#122e31;margin:8px 0 7px;overflow:hidden}.ev-progress-track i{display:block;height:100%;border-radius:3px;transition:width .3s}
+.ev-claims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.ev-claims button{min-width:0;height:37px;white-space:nowrap;overflow:hidden;font-size:8px;font-weight:1000;border:1px solid #bfa875;border-radius:7px;padding:4px 2px;background:linear-gradient(#456b5b,#304b46);color:#f5e6c8}.ev-claims button small{display:block;font-size:8px;color:#efd08e;margin-top:1px}.ev-claims button.ready{background:linear-gradient(#efcc80,#a57d3c);color:#3a2e1d;animation:ev-glow 2s infinite alternate}.ev-claims button.ready small{color:#654317}.ev-claims button.collected{background:#244638;color:#bde0be;border-color:#679c78;opacity:1}
+@keyframes ev-glow{from{box-shadow:0 0 0 #e6c56d00}to{box-shadow:0 0 10px #e6c56d66}}
+.ev-launch{width:100%;margin-top:6px;height:28px;border-radius:7px;background:linear-gradient(#dcab67,#ad6849);border:1px solid #f9dc9a;color:#3d2e29;font-size:10px;font-weight:1000;box-shadow:inset 0 1px #fff4c78c}.ev-launch span{float:right}
+.ev-pager{display:flex;align-items:center;justify-content:space-between;margin:12px 0 3px}.ev-pager span{color:#b8d7c9;font-size:9px;font-weight:900}.ev-pager button{background:#37574e;border:1px solid #c6ad7c;border-radius:8px;color:#f5e9ce;font-size:9px;font-weight:950;padding:8px 13px}
+.ev-section-note{color:#cadbcc;padding:9px;background:#264d46;border-radius:9px;font-size:10px;line-height:1.5;margin-bottom:10px}
+.ev-world-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ev-world{text-align:left;display:flex;align-items:center;gap:8px;border:1px solid var(--festival-color);border-radius:10px;padding:10px;min-width:0;background:linear-gradient(130deg,#365e52,#263f46);color:#fff0d0}.ev-world.selected{box-shadow:0 0 0 2px #ffdc91}.ev-world-icon{width:40px;height:40px;display:grid;place-items:center;font-size:26px;background:#162e35;border-radius:9px;flex:0 0 40px}.ev-world>span:nth-child(2){min-width:0}.ev-world b{display:block;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ev-world small{display:block;font-size:8px;color:#c6d7c9}.ev-world-count{display:none}
+.ev-market-banner{display:flex;align-items:center;gap:9px;background:linear-gradient(120deg,#70543b,#2e5549);padding:13px;border-radius:11px;border:1px solid #eac88f;font-size:25px}.ev-market-banner b{font-size:13px}.ev-market-banner span{font-size:10px;color:#f0deba;margin-left:auto}
+.ev-market{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:12px}.ev-market-item{background:linear-gradient(#395c50,#243b40);border:1px solid #d0b381;border-radius:11px;padding:13px;display:flex;gap:6px;flex-direction:column;align-items:center;text-align:center}.ev-market-item>span{font-size:31px}.ev-market-item b{font-size:11px}.ev-market-item small{font-size:9px;color:#c8dbce;line-height:1.4;flex:1}.ev-market-item button{width:100%;background:linear-gradient(#dba965,#9f6d45);border:1px solid #ffdfb2;border-radius:7px;color:#fff4d5;padding:8px 3px;font-size:9px;font-weight:1000}
+.ev-history{display:grid;gap:6px}.ev-history div{display:flex;align-items:center;gap:7px;background:#315349;border:1px solid #688b78;padding:10px;border-radius:7px;font-size:11px}.ev-history strong{flex:1}.ev-history small{font-size:9px;color:#c5b691}.ev-history p{font-size:11px;color:#d5e7d8}
+@media(max-width:740px){.gp-sheet:has(.ev-root){height:min(76dvh,620px)}.ev-hero{grid-template-columns:1fr 115px;min-height:123px;padding:13px}.ev-hero h3{font-size:21px}.ev-hero p{font-size:9px;margin-bottom:6px}.ev-shield{width:62px;height:75px;font-size:35px}.ev-orbit{font-size:20px}.ev-hero-art{min-height:95px}.ev-hero-stats span{padding:4px;font-size:7px}.ev-hero-stats b{font-size:11px}.ev-featured strong{font-size:8px}.ev-quests{grid-template-columns:repeat(2,minmax(0,1fr))}.ev-world-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ev-market{grid-template-columns:repeat(2,minmax(0,1fr))}.ev-filter select{flex-basis:110px}}
+@media(max-width:550px){.ev-hero{grid-template-columns:minmax(0,1fr) 64px;padding:9px}.ev-hero-art{min-height:80px}.ev-hero h3{font-size:19px}.ev-shield{width:48px;height:57px;font-size:26px;border-width:3px}.ev-orbit{font-size:15px}.ev-orbit-b{top:4px;right:0}.ev-orbit-c{bottom:1px;right:0}.ev-overline{font-size:7px}.ev-hero-stats span:last-child{display:none}.ev-tickets small{display:none}.ev-featured{display:block}.ev-featured>div{margin-top:6px}.ev-filter{flex-wrap:wrap}.ev-filter select{flex:1}.ev-filter input{flex-basis:55%}.ev-quests{grid-template-columns:1fr}.ev-market-banner{flex-wrap:wrap}.ev-market-banner span{margin-left:0}.ev-world-grid{grid-template-columns:1fr}.ev-quest-top{gap:5px}}
+@media(max-height:480px) and (min-width:570px){.gp-sheet:has(.ev-root){bottom:70px;height:min(76dvh,470px)}.gp-sheet:has(.ev-root) .gp-header{padding:5px 11px}.gp-sheet:has(.ev-root) .gp-header h2{font-size:14px}.gp-sheet:has(.ev-root) .gp-scroll{padding:7px 10px}.ev-hero{min-height:100px;padding:8px 12px;grid-template-columns:minmax(0,1fr) 90px}.ev-hero h3{font-size:22px}.ev-hero p{display:none}.ev-shield{width:55px;height:64px;font-size:27px}.ev-hero-art{min-height:75px}.ev-orbit{font-size:18px}.ev-hero-stats{margin-top:9px}.ev-tickets{padding:5px 9px}.ev-tabs{margin-bottom:3px}.ev-tabs button{padding:6px 8px}.ev-featured{margin:3px 0 4px}.ev-featured button{padding:5px}.ev-quest{padding:6px}.ev-claims button{height:31px}}
+/* Large festival boards take priority over village HUD while opened. */
+@media(min-width:570px) and (max-height:560px){
+ .gp-sheet:has(.ev-root){position:absolute;left:10px;right:10px;top:7px;bottom:7px;width:calc(100vw - 20px);height:auto;max-height:none;z-index:24;border-radius:13px}
+ .gp-sheet:has(.ev-root) .gp-header{height:40px;min-height:40px;padding:4px 10px;align-items:center}
+ .gp-sheet:has(.ev-root) .gp-header .gp-heading-badge{width:30px;height:30px;font-size:16px}
+ .gp-sheet:has(.ev-root) .gp-header h2{font-size:14px;margin:0}
+ .gp-sheet:has(.ev-root) .gp-header small{font-size:7px}
+ .gp-sheet:has(.ev-root) .gp-scroll{padding:5px 10px 10px}
+ .ev-hero{height:65px;min-height:65px;padding:6px 10px;grid-template-columns:1fr 70px}
+ .ev-hero h3{font-size:19px;margin:2px 0 5px}.ev-overline{font-size:7px}
+ .ev-hero-stats{margin:2px 0}.ev-hero-stats span{padding:2px 6px;font-size:7px}.ev-hero-stats b{font-size:10px}
+ .ev-hero-art{min-height:50px}.ev-shield{width:41px;height:49px;font-size:22px;border-width:3px}
+ .ev-orbit{font-size:13px}.ev-orbit-a{left:2px;top:0}.ev-orbit-b{right:0;top:0}.ev-orbit-c{right:0;bottom:0}
+ .ev-tickets{padding:3px 8px;margin:5px 0}.ev-tickets b{font-size:12px}.ev-tickets span{font-size:9px}.ev-tickets small{font-size:8px}
+ .ev-tabs{margin-bottom:4px}.ev-tabs button{font-size:8px;padding:5px 9px}
+ .ev-featured{margin:0 0 4px}.ev-featured strong{font-size:8px}.ev-featured button{font-size:8px;padding:4px 7px}
+ .ev-filter{margin:0 0 3px}.ev-filter button,.ev-filter select,.ev-filter input{height:27px;padding:4px 7px;font-size:9px}
+ .ev-count{padding:1px 0 4px;font-size:8px}.ev-quest-top{gap:4px}.ev-quest-icon{height:29px;width:29px;flex-basis:29px;font-size:18px}
+ .ev-quest{padding:5px}.ev-quest-copy strong{font-size:10px}.ev-quest-copy span{font-size:8px}
+ .ev-progress-track{margin:5px 0 4px}.ev-claims button{height:25px;font-size:8px;padding:1px}.ev-claims button small{font-size:7px}
+ .ev-quests{gap:6px}
+}
+@media(min-width:570px) and (max-height:560px){.gp-sheet:has(.ev-root){transform:none;max-height:none}}
+.unit-attack-preview-controls{display:flex;align-items:center;justify-content:center;gap:12px;background:#24433b;padding:7px;border-top:1px solid #c8a56e}.unit-attack-preview-controls button{background:linear-gradient(#ecc47c,#b9804c);border:1px solid #fff0be;border-radius:8px;padding:9px 16px;color:#342a26;font-size:11px;font-weight:950}.unit-attack-preview-controls small{font-size:10px;color:#d4d9be}
+@media(max-height:560px){.unit-preview-canvas{height:min(46dvh,310px)}}
+
+/* V11 daily contract cards */
+.ev-daily-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.ev-daily{min-width:0}.ev-daily .ev-progress-track i{background:linear-gradient(90deg,#e3a84d,#fff1aa)}.ev-daily .ev-quest-icon{font-size:1.7rem}@media(max-width:700px){.ev-daily-grid{grid-template-columns:1fr}}
+
+/* V12 Animation Lab: compact controls on landscape phones */
+.unit-attack-preview-controls.v12-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;padding:8px 6px;}
+.unit-attack-preview-controls.v12-controls button{min-height:32px;font-size:11px;letter-spacing:.03em;padding:6px 10px;border-radius:9px;background:linear-gradient(180deg,#46676a,#293f43);color:#fff1d4;border:1px solid #b59662;cursor:pointer;}
+.unit-attack-preview-controls.v12-controls button:active,.unit-attack-preview-controls.v12-controls button.active{background:linear-gradient(180deg,#916a39,#57392b);border-color:#ffdf94;}
+.unit-attack-preview-controls.v12-controls small{flex-basis:100%;text-align:center;color:#dfce9c;font-size:10px;}
+@media(max-height:520px){.unit-attack-preview-controls.v12-controls{gap:4px;padding:4px}.unit-attack-preview-controls.v12-controls button{min-height:28px;padding:4px 8px}}
